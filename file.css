@@ -1,0 +1,29 @@
+body {
+    background-color: #25049c;
+    font-size: 20px;
+    font-family: Trebuchet MS, sans-serif;
+}
+
+/* Styles for mobile */
+@media only screen and (min-width: 680px) {
+    body {
+        background-color: #10c753;
+        font-size: 18px;
+    }
+}
+
+/* Styles for tablet */
+@media only screen and (min-width: 768px) {
+    body {
+        background-color: #bab515;
+        font-size: 30;
+    }
+}
+
+/* Styles for laptop*/
+@media only screen and (min-width: 1000px) {
+    body {
+        background-color: #af2525;
+        font-size: 40px;
+    }
+}
